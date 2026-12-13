@@ -23,7 +23,7 @@ export const facebookContentBrands: FacebookBrandShowcase[] = [
         url: 'https://www.facebook.com/reel/1081079129816071',
         title: 'Khoảnh khắc tuyệt vời của Wilson là được mang đến nụ cười trọn vẹn cho khách hàng',
         description: 'Khoảnh khắc xúc động khi trao tặng nụ cười mới và sự tự tin rạng rỡ cho khách hàng.',
-        thumbnail: 'https://scontent.fsgn8-3.fna.fbcdn.net/v/t15.5256-10/426258261_408954801689894_4325661391631666604_n.jpg?stp=dst-jpg_s1000x1200_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c26028&_nc_ohc=trCUjIV1umwQ7kNvwEso-BM&_nc_oc=Adp-iY_Re5Iw8wrV-vydyx9-swZypl22_RYshu1JpyPvHkjDbCmq_7ZG6U4Gf2kmLhY&_nc_zt=23&_nc_ht=scontent.fsgn8-3.fna&_nc_gid=rT6KRu2GilVb3GHmU9nNDw&_nc_ss=7320f&oh=00_AQPyEnQTNb_pJ92h6VNn7Czm7jI5TdlgHkbG4z1u0FfI2A&oe=6AC46C37',
+        thumbnail: '/facebook-posts/reels/wilson-reel-1.jpg',
         tag: ''
       },
       {
@@ -31,7 +31,7 @@ export const facebookContentBrands: FacebookBrandShowcase[] = [
         url: 'https://www.facebook.com/reel/1348835589111645',
         title: 'Cô chú nào có gặp tình trạng như chú Bé thì nhanh chóng đi trồng Implant để có hàm răng chắc khỏe nhé',
         description: 'Lắng nghe tâm sự chân thành từ khách hàng thực tế sau hành trình trồng răng Implant an toàn.',
-        thumbnail: 'https://scontent.fsgn8-3.fna.fbcdn.net/v/t15.5256-10/418286982_1025207635241580_2264359077197858722_n.jpg?stp=dst-jpg_s1000x1200_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c26028&_nc_ohc=n8TUdUOmTGwQ7kNvwGPpube&_nc_oc=AdqAdobzxAKTKrhLYcTSzHKL4PqOelv2tC7ZUlCzj3mU2nEU2gv-DjBT0fN3o48445c&_nc_zt=23&_nc_ht=scontent.fsgn8-3.fna&_nc_gid=JZ6OYvhWY-WyFrlV4gesGw&_nc_ss=7320f&oh=00_AQOLObMBBqce8XGq__IbGC9D0xArZRbyxs5cGfalgUvEYQ&oe=6AC45A97',
+        thumbnail: '/facebook-posts/reels/wilson-reel-2.jpg',
         tag: ''
       },
       {
@@ -39,7 +39,7 @@ export const facebookContentBrands: FacebookBrandShowcase[] = [
         url: 'https://www.facebook.com/reel/1478697306338116',
         title: 'Niềng răng có bồ là thật - Hành trình thăng hạng nhan sắc cùng Nha khoa Wilson',
         description: 'Góc nhìn trẻ trung, gần gũi về câu chuyện niềng răng mắc cài và sự thay đổi diện mạo bất ngờ.',
-        thumbnail: 'https://scontent.fsgn8-4.fna.fbcdn.net/v/t15.5256-10/438194305_1604913730325365_3583822544718130002_n.jpg?stp=dst-jpg_s1000x1200_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c26028&_nc_ohc=vDV3rQPWdUAQ7kNvwGvDuSi&_nc_oc=Adro5hMdgdTGCM8N0k8aQwSjmgBPzA5Dt4Co0QO8zFfNQKVLSIzfLBumZgRHVAQSVR4&_nc_zt=23&_nc_ht=scontent.fsgn8-4.fna&_nc_gid=tdY9NGLZkfMPyeAOZ1NwIg&_nc_ss=7320f&oh=00_AQM_Z3N-nm0cDJAGKyGZeK4ksHJSGf6X_s1SjOEHvW0ljA&oe=6AC47022',
+        thumbnail: '/facebook-posts/reels/wilson-reel-3.jpg',
         tag: ''
       },
       {
@@ -47,7 +47,7 @@ export const facebookContentBrands: FacebookBrandShowcase[] = [
         url: 'https://www.facebook.com/reel/485705944058855',
         title: 'Nhổ bỏ "siêu cầu răng sứ" và quá trình cấy 4 trụ Implant - Khách Hàng Anh Tuấn (47 tuổi)',
         description: 'Trực quan quá trình cấy ghép Implant không đau, giúp phục hồi chức năng ăn nhai hoàn hảo.',
-        thumbnail: 'https://scontent.fsgn8-3.fna.fbcdn.net/v/t15.5256-10/470947222_477849511587024_6870855620279074284_n.jpg?stp=dst-jpg_s1000x1200_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c26028&_nc_ohc=rI8P_0QliTIQ7kNvwHXSGeg&_nc_oc=Adozt887yCGQPDar7HZQDNvhYW6u05GBfHpia_MrOjoziyI9hG3SxMvr2DLzX6BL3VE&_nc_zt=23&_nc_ht=scontent.fsgn8-3.fna&_nc_gid=sATQ3QBYOTDeyZldUNEplQ&_nc_ss=7320f&oh=00_AQOpbCugY0sT5zmx8iIAsd-gXHNSDy3HbrLI6TDp_K0C9g&oe=6AC44390',
+        thumbnail: '/facebook-posts/reels/wilson-reel-4.jpg',
         tag: ''
       }
     ],
@@ -101,7 +101,7 @@ export const facebookContentBrands: FacebookBrandShowcase[] = [
         url: 'https://www.facebook.com/reel/1138963877139965',
         title: 'Muốn ghép nhiều ảnh Colorbook hỗ trợ, cà da chỉnh sáng xử lý giùm luôn - Ảnh cổng cưới 60x90',
         description: 'Chỉ cần dâu rể chốt đơn Ảnh Cổng size 60x90cm trở lên là tụi em MIỄN PHÍ thiết kế cho mình nha!',
-        thumbnail: 'https://scontent.fsgn8-3.fna.fbcdn.net/v/t15.5256-10/594404409_1345295267092867_2280292121256533967_n.jpg?stp=dst-jpg_s1000x1200_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c26028&_nc_ohc=tXcWeWj8TZ4Q7kNvwEmeyBo&_nc_oc=Adp31DX4kMzKPQSV3eXDIaXarO7sfAvL2MCwBh7DgsmzTId8svQkM9cTe4CEdnK9Do4&_nc_zt=23&_nc_ht=scontent.fsgn8-3.fna&_nc_gid=ZZg3YEe7Q7LuZCcFiJsJhw&_nc_ss=7320f&oh=00_AQMuv8fFmIHANmBvGLSKdoj4A5SAudqlmh1j4JZ3QPcemQ&oe=6AC44BA6',
+        thumbnail: '/facebook-posts/reels/colorbook-reel-1.jpg',
         tag: ''
       },
       {
@@ -109,7 +109,7 @@ export const facebookContentBrands: FacebookBrandShowcase[] = [
         url: 'https://www.facebook.com/reel/2175264512807015',
         title: 'Đặt Album cưới tặng phí thiết kế còn được quà mang về? Tin được không?',
         description: 'Phải tin chớ, bởi vì tại Colorbook rất nhiều chương trình ưu đãi hấp dẫn đang chờ đón mọi người!',
-        thumbnail: 'https://scontent.fsgn8-4.fna.fbcdn.net/v/t15.5256-10/638787527_1657981518530599_6410856817344569722_n.jpg?stp=dst-jpg_s1000x1200_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c26028&_nc_ohc=U81Swq4HXfkQ7kNvwHwjc3r&_nc_oc=AdpSSaNU2y4gWG5ileJl0oiG1lHrBDkjLdpCikcVS0YnijnlLdaFzSMlzJ0_1FL-kK0&_nc_zt=23&_nc_ht=scontent.fsgn8-4.fna&_nc_gid=aIyiBG-oTc6-zLuGzkfIFw&_nc_ss=7320f&oh=00_AQO80I6R8cfypmV-nkV_LBzC6JyPuJ4eG-mgOoVAcid_cQ&oe=6AC47443',
+        thumbnail: '/facebook-posts/reels/colorbook-reel-2.jpg',
         tag: ''
       },
       {
@@ -117,7 +117,7 @@ export const facebookContentBrands: FacebookBrandShowcase[] = [
         url: 'https://www.facebook.com/reel/26151428594448072',
         title: 'Ảnh Nam Châm Khung Nhôm - Không chỉ là ảnh cổng mà còn là một hệ tư tưởng phong cách sống',
         description: 'Dòng sản phẩm khung ảnh nam châm cao cấp, tháo lắp thông minh tiện lợi cho căn hộ hiện đại.',
-        thumbnail: 'https://scontent.fsgn8-4.fna.fbcdn.net/v/t15.5256-10/631412504_2080963709146300_3911868979279414253_n.jpg?stp=dst-jpg_s1000x1200_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c26028&_nc_ohc=oCPr-Qw7ewEQ7kNvwHxdgpL&_nc_oc=AdoSyu_dj2iTZzlG4Y15gJ352luGHnpwXt-EdtFwPDuYEA_JH38k9HrRRVdJlX9rCsk&_nc_zt=23&_nc_ht=scontent.fsgn8-4.fna&_nc_gid=57xqTw8dElaJrEyFF1_XeA&_nc_ss=7320f&oh=00_AQPIgvKh_v2rZDp6CBvvvDuE6zLNK5G1RBNZeBczfpxdWw&oe=6AC44862',
+        thumbnail: '/facebook-posts/reels/colorbook-reel-3.jpg',
         tag: ''
       },
       {
@@ -125,7 +125,7 @@ export const facebookContentBrands: FacebookBrandShowcase[] = [
         url: 'https://www.facebook.com/reel/1382261839106616',
         title: 'Cuối tháng tụi em review sản phẩm hết mình, bất chấp mọi thứ để chạy KPIs',
         description: 'Tuyến nội dung hài hước bắt trend viral giúp kéo lượng lớn khách trẻ ghé thăm showroom xem mẫu.',
-        thumbnail: 'https://scontent.fsgn8-4.fna.fbcdn.net/v/t15.5256-10/632633882_900749429357325_6627983265652786099_n.jpg?stp=dst-jpg_s1000x1200_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c26028&_nc_ohc=hCXm8k6ZgaYQ7kNvwGZRfbb&_nc_oc=AdrsOQ97BBuWTc9sywlxCDjK3vOdZAVtl7mQ6dHuEzkfLNZ2t5Ym-8jOUlvgxqyTCh8&_nc_zt=23&_nc_ht=scontent.fsgn8-4.fna&_nc_gid=Vy99m5-crcAAkDrmL7vtpw&_nc_ss=7320f&oh=00_AQOW_82_P2Y9k75z_Pi8NP1RoofVT1w5ikRs0nb4B00BJw&oe=6AC44EAB',
+        thumbnail: '/facebook-posts/reels/colorbook-reel-4.jpg',
         tag: ''
       }
     ],
@@ -154,7 +154,7 @@ export const facebookContentBrands: FacebookBrandShowcase[] = [
         url: 'https://www.facebook.com/reel/1028113658588698',
         title: 'Mẫu váy best choice cho các tín đồ yêu vẻ đẹp kiêu sa - BST Blooming mùa cưới 2024',
         description: 'Thiết kế ấn tượng thuộc BST Blooming dành tặng riêng các nàng dâu trong mùa cưới.',
-        thumbnail: 'https://scontent.fsgn8-4.fna.fbcdn.net/v/t15.5256-10/458394648_501756702559030_8713417342851136733_n.jpg?stp=dst-jpg_s1000x1200_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c26028&_nc_ohc=iED5rK4Oc4cQ7kNvwFUBq5S&_nc_oc=AdprOnTQtSzgz8tBvtPEtMobqYe5OgcKwSNlsN_GjKGX8avCfeLS2Btvl4nAzlhRwi8&_nc_zt=23&_nc_ht=scontent.fsgn8-4.fna&_nc_gid=VSisJip1dQVt7In2F6si0Q&_nc_ss=7320f&oh=00_AQNbINlaqNbSIIMgZkKYGpB2UZ4d7JWNtAF3XzOKpt9MFA&oe=6AC440AA',
+        thumbnail: '/facebook-posts/reels/cilove-reel-1.jpg',
         tag: ''
       },
       {
@@ -162,7 +162,7 @@ export const facebookContentBrands: FacebookBrandShowcase[] = [
         url: 'https://www.facebook.com/reel/8676782289006818',
         title: 'Chiều lòng các nàng dâu yêu thích phong cách sang trọng chuẩn style Châu Âu - Thiết kế Eternity',
         description: 'Mẫu váy khiến nàng trở thành tâm điểm của mọi ánh nhìn với vẻ đẹp thanh lịch và quyến rũ khó cưỡng.',
-        thumbnail: 'https://scontent.fsgn8-4.fna.fbcdn.net/v/t15.5256-10/459968232_511550228264223_3073466060328398510_n.jpg?stp=dst-jpg_s1000x1200_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c26028&_nc_ohc=ichn3zH8JdAQ7kNvwEZ91Ia&_nc_oc=AdrHk94U3Zarpf3ge8XJ7le_bdv-ANuAP22aT0_fWU8TCroXQKD8yoXfbu91bZHbE98&_nc_zt=23&_nc_ht=scontent.fsgn8-4.fna&_nc_gid=XpNIrNOO6udIT1KYAkDEDA&_nc_ss=7320f&oh=00_AQOpvs1YgcEEuYt0IcX1MA94oL65pPCsTx1iKAHWgxK3Cg&oe=6AC453F7',
+        thumbnail: '/facebook-posts/reels/cilove-reel-2.jpg',
         tag: ''
       },
       {
@@ -178,7 +178,7 @@ export const facebookContentBrands: FacebookBrandShowcase[] = [
         url: 'https://www.facebook.com/reel/1577929242790918',
         title: 'Nhiều deal chụp cưới siêu hot chỉ có trong phiên livestream LoveNote & BST Váy CiLove',
         description: 'Phiên livestream đặc biệt đem lại hàng chục lượt đăng ký gói chụp ảnh cưới và thuê váy cưới cao cấp.',
-        thumbnail: 'https://scontent.fsgn8-3.fna.fbcdn.net/v/t15.5256-10/455685516_395012506946040_8642749003458420724_n.jpg?stp=dst-jpg_s1000x1200_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c26028&_nc_ohc=GqJfvYB6O6QQ7kNvwGXHbF5&_nc_oc=AdocE5iCQPbIZivGPe2ive2e9cUxjVWyzbS3fLmPmxJNg4WZa9H_9OdKa9mUFZCtkeI&_nc_zt=23&_nc_ht=scontent.fsgn8-3.fna&_nc_gid=p9UUnB5d-nNEyLbPsaw9Ww&_nc_ss=7320f&oh=00_AQNXTTQ_mlDezQ_2FNTDOwjclfy8C1AsJTN0oG2hf4fDZw&oe=6AC442B8',
+        thumbnail: '/facebook-posts/reels/cilove-reel-4.jpg',
         tag: ''
       }
     ],
@@ -244,7 +244,7 @@ export const facebookContentBrands: FacebookBrandShowcase[] = [
         url: 'https://www.facebook.com/reel/1144096304159588',
         title: 'Hé lộ quy trình chưng yến tươi thơm ngon, chuẩn vị tại Yến Huỳnh - 12+ vị yến chưng hấp dẫn',
         description: 'Từng công đoạn đều được chăm chút tỉ mỉ, đảm bảo phương châm Vị Yến Việt Nguyên Bản.',
-        thumbnail: 'https://scontent.fsgn8-3.fna.fbcdn.net/v/t15.5256-10/491217941_1756622298220996_5472883587683604979_n.jpg?stp=dst-jpg_s1000x1200_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c26028&_nc_ohc=GtjYMKNhozMQ7kNvwHUxhKY&_nc_oc=AdobJWhORzGGQ1IOpjEIKe0FCzOrOvxG_RSJvnqSx0YhofN9LQ_PA0yPS8oxZ346WbI&_nc_zt=23&_nc_ht=scontent.fsgn8-3.fna&_nc_gid=SjlbiMMVyW2nPEeyeyA2CQ&_nc_ss=7320f&oh=00_AQPDuGRKktG6Px5kZbStHZjleh22bhLi4BWTLOucHp9DZQ&oe=6AC442C9',
+        thumbnail: '/facebook-posts/reels/yenhuynh-reel-1.jpg',
         tag: ''
       }
     ],

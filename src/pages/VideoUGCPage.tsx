@@ -11,6 +11,7 @@ interface UGCVideoItem {
   title: string;
   originalFileName: string;
   videoSrc: string;
+  posterSrc: string;
   description: string;
   colorScheme: 'pink' | 'matcha';
 }
@@ -22,17 +23,19 @@ export const VideoUGCPage: React.FC<VideoUGCPageProps> = ({ onNavigate }) => {
   const ugcVideos: UGCVideoItem[] = [
     {
       id: 'ugc-1',
-      title: 'Thiết kế chưa có tên (1)',
-      originalFileName: 'Thiết kế chưa có tên (1).mp4',
+      title: 'TIKTOK - KHÁNH LY',
+      originalFileName: 'TIKTOK - KHÁNH LY.mp4',
       videoSrc: '/ugc-videos/ugc-1.mp4',
+      posterSrc: '/ugc-videos/posters/ugc-1.jpg',
       description: 'Trải nghiệm dịch vụ thực tế từ góc nhìn khách hàng, tạo độ tin cậy và gắn kết tự nhiên.',
       colorScheme: 'pink'
     },
     {
       id: 'ugc-2',
-      title: 'Thiết kế chưa có tên',
-      originalFileName: 'Thiết kế chưa có tên.mp4',
+      title: 'TIKTOK - THANH HIỀN',
+      originalFileName: 'TIKTOK - THANH HIỀN.mp4',
       videoSrc: '/ugc-videos/ugc-2.mp4',
+      posterSrc: '/ugc-videos/posters/ugc-2.jpg',
       description: 'Quy trình tư vấn và chăm sóc khách hàng thân thiện, tự nhiên và gần gũi.',
       colorScheme: 'matcha'
     },
@@ -41,15 +44,53 @@ export const VideoUGCPage: React.FC<VideoUGCPageProps> = ({ onNavigate }) => {
       title: 'TIKTOK - KIM SÂM',
       originalFileName: 'TIKTOK - KIM SÂM.mp4',
       videoSrc: '/ugc-videos/ugc-3.mp4',
+      posterSrc: '/ugc-videos/posters/ugc-3.jpg',
       description: 'Video review không gian và dịch vụ trực quan, truyền tải đúng thông điệp thương hiệu.',
       colorScheme: 'pink'
     },
     {
       id: 'ugc-4',
-      title: 'v10025g50000cm8em0nog65gfg9nda20',
-      originalFileName: 'v10025g50000cm8em0nog65gfg9nda20.mp4',
+      title: 'TIKTOK - VƯƠNG',
+      originalFileName: 'TIKTOK - VƯƠNG 2.mp4',
       videoSrc: '/ugc-videos/ugc-4.mp4',
+      posterSrc: '/ugc-videos/posters/ugc-4.jpg',
       description: 'Góc nhìn chân thật từ Creator, kích thích tương tác và hỗ trợ thúc đẩy chuyển đổi.',
+      colorScheme: 'matcha'
+    },
+    {
+      id: 'ugc-5',
+      title: 'TIKTOK - KHÁNH HUYỀN',
+      originalFileName: 'TIKTOK - KHÁNH HUYỀN.mp4',
+      videoSrc: '/ugc-videos/ugc-5.mp4',
+      posterSrc: '/ugc-videos/posters/ugc-5.jpg',
+      description: 'Creator dẫn dắt hành trình từ đặt lịch đến trải nghiệm tại phòng khám, khơi gợi nhu cầu một cách tự nhiên.',
+      colorScheme: 'pink'
+    },
+    {
+      id: 'ugc-6',
+      title: 'TIKTOK - XUÂN TRANG',
+      originalFileName: 'TIKTOK - XUÂN TRANG.mp4',
+      videoSrc: '/ugc-videos/ugc-6.mp4',
+      posterSrc: '/ugc-videos/posters/ugc-6.jpg',
+      description: 'Theo chân Creator khám răng từ quầy lễ tân đến phòng điều trị, giúp khách hàng hình dung rõ dịch vụ.',
+      colorScheme: 'matcha'
+    },
+    {
+      id: 'ugc-7',
+      title: 'TIKTOK - THÚY VY',
+      originalFileName: 'TIKTOK THÚY VY.mp4',
+      videoSrc: '/ugc-videos/ugc-7.mp4',
+      posterSrc: '/ugc-videos/posters/ugc-7.jpg',
+      description: 'Lồng ghép câu chuyện đời thường với trải nghiệm cấy Implant thực tế, gần gũi và đáng tin cậy.',
+      colorScheme: 'pink'
+    },
+    {
+      id: 'ugc-8',
+      title: 'TIKTOK - QUỲNH',
+      originalFileName: 'Tiktok Quỳnh.mp4',
+      videoSrc: '/ugc-videos/ugc-8.mp4',
+      posterSrc: '/ugc-videos/posters/ugc-8.jpg',
+      description: 'Năng lượng vui tươi, giới thiệu không gian phòng khám hiện đại và quy trình chăm sóc chuyên nghiệp.',
       colorScheme: 'matcha'
     }
   ];
@@ -159,7 +200,7 @@ export const VideoUGCPage: React.FC<VideoUGCPageProps> = ({ onNavigate }) => {
             </p>
           </div>
 
-          {/* Grid 4 Videos (Cân đối 4 cột desktop hoặc 2 video/hàng trên mobile) */}
+          {/* Grid 8 Videos (Cân đối 4 cột desktop hoặc 2 video/hàng trên mobile) */}
           <div 
             className="ugc-videos-grid"
             style={{
@@ -207,6 +248,7 @@ export const VideoUGCPage: React.FC<VideoUGCPageProps> = ({ onNavigate }) => {
                   >
                     <video
                       src={item.videoSrc}
+                      poster={item.posterSrc}
                       controls
                       playsInline
                       preload="metadata"
@@ -342,6 +384,7 @@ export const VideoUGCPage: React.FC<VideoUGCPageProps> = ({ onNavigate }) => {
             >
               <video
                 src={activeVideoModal.videoSrc}
+                poster={activeVideoModal.posterSrc}
                 controls
                 autoPlay
                 playsInline
