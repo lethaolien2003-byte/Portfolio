@@ -402,6 +402,29 @@ export const HomePage: React.FC<HomePageProps> = ({
         </div>
       </section>
 
+      {/* SECTION: CÔNG CỤ */}
+      <section id="tools" style={{ padding: '48px 20px 24px', backgroundColor: '#FFFFFF' }}>
+        <div style={{ maxWidth: '1000px', margin: '0 auto', textAlign: 'center' }}>
+          <h2 className="font-serif" style={{ fontSize: 'clamp(2rem, 3.8vw, 2.8rem)', color: 'var(--text-dark)', fontWeight: 800, lineHeight: 1.2 }}>
+            {t('Công cụ')} <span style={{ color: 'var(--pink-deep)', fontStyle: 'italic' }}>{t('sử dụng')}</span>
+          </h2>
+          <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '28px 48px', marginTop: '28px' }}>
+            {[
+              { name: 'CapCut', logo: '/tools/capcut.png' },
+              { name: 'Antigravity', logo: '/tools/antigravity.png' },
+              { name: 'Claude', logo: '/tools/claude.png' },
+              { name: 'ChatGPT', logo: '/tools/chatgpt.png' },
+              { name: 'Canva', logo: '/tools/canva.png' }
+            ].map((tool) => (
+              <div key={tool.name} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '10px', width: '96px' }}>
+                <img src={tool.logo} alt={tool.name} loading="lazy" style={{ width: '56px', height: '56px', objectFit: 'contain', borderRadius: '14px' }} />
+                <span style={{ fontSize: '0.92rem', fontWeight: 700, color: 'var(--text-dark)' }}>{tool.name}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* 5. SECTION: CÁC BRAND ĐÃ ĐỒNG HÀNH */}
       <section 
         id="partner-brands"
