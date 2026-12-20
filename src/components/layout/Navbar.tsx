@@ -129,6 +129,25 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
               </a>
             );
           })}
+          {/* Icon kín đáo sang bản sao gửi khách (#/marketing) */}
+          <a
+            href="#/marketing"
+            title="Portfolio Marketing"
+            aria-label="Portfolio Marketing"
+            className="mkt-icon"
+            style={{
+              fontSize: '0.8rem',
+              textDecoration: 'none',
+              padding: '4px',
+              opacity: 0.35,
+              transition: 'opacity 0.2s ease',
+              lineHeight: 1
+            }}
+            onMouseEnter={(e) => { e.currentTarget.style.opacity = '1'; }}
+            onMouseLeave={(e) => { e.currentTarget.style.opacity = '0.35'; }}
+          >
+            ✦
+          </a>
         </nav>
 
         {/* Desktop Divider before Language Switcher */}
@@ -183,7 +202,17 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
           {/* Mobile Language Switcher Row */}
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '6px 12px 10px', borderBottom: '1px solid rgba(85, 122, 70, 0.1)' }}>
             <span style={{ fontSize: '0.8rem', fontWeight: 700, color: 'var(--text-muted)' }}>Ngôn ngữ / Language:</span>
-            <LanguageSwitcher compact />
+            <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+              <a
+                href="#/marketing"
+                onClick={() => setMobileMenuOpen(false)}
+                aria-label="Portfolio Marketing"
+                style={{ fontSize: '0.8rem', textDecoration: 'none', opacity: 0.35, padding: '4px', lineHeight: 1 }}
+              >
+                ✦
+              </a>
+              <LanguageSwitcher compact />
+            </div>
           </div>
 
           {allNavItems.map((item) => (
