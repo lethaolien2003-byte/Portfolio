@@ -148,6 +148,25 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
           >
             ✦
           </a>
+          {/* Icon kín đáo sang bản sao 2 (#/marketing-2) */}
+          <a
+            href="#/marketing-2"
+            title="Portfolio Marketing 2"
+            aria-label="Portfolio Marketing 2"
+            className="mkt-icon"
+            style={{
+              fontSize: '0.8rem',
+              textDecoration: 'none',
+              padding: '4px',
+              opacity: 0.35,
+              transition: 'opacity 0.2s ease',
+              lineHeight: 1
+            }}
+            onMouseEnter={(e) => { e.currentTarget.style.opacity = '1'; }}
+            onMouseLeave={(e) => { e.currentTarget.style.opacity = '0.35'; }}
+          >
+            ✧
+          </a>
         </nav>
 
         {/* Desktop Divider before Language Switcher */}
@@ -210,6 +229,14 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
                 style={{ fontSize: '0.8rem', textDecoration: 'none', opacity: 0.35, padding: '4px', lineHeight: 1 }}
               >
                 ✦
+              </a>
+              <a
+                href="#/marketing-2"
+                onClick={() => setMobileMenuOpen(false)}
+                aria-label="Portfolio Marketing 2"
+                style={{ fontSize: '0.8rem', textDecoration: 'none', opacity: 0.35, padding: '4px', lineHeight: 1 }}
+              >
+                ✧
               </a>
               <LanguageSwitcher compact />
             </div>

@@ -122,13 +122,13 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onSelectPhoto }) => {
 
           {/* Quick Jump Buttons */}
           <div className="hero-quick-buttons" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '14px', flexWrap: 'wrap' }}>
-            <a href="#about-me" className="btn-matcha-primary" style={{ textDecoration: 'none', padding: '9px 24px', fontSize: '0.88rem' }}>
+            <a href="#about-me" onClick={(e) => { e.preventDefault(); document.getElementById('about-me')?.scrollIntoView({ behavior: 'smooth' }); }} className="btn-matcha-primary" style={{ textDecoration: 'none', padding: '9px 24px', fontSize: '0.88rem' }}>
               <span>{t('Một chút về mình')}</span>
             </a>
-            <a href="#skills-experience" className="btn-cute-pink" style={{ textDecoration: 'none', padding: '9px 24px', fontSize: '0.88rem' }}>
+            <a href="#skills-experience" onClick={(e) => { e.preventDefault(); document.getElementById('skills-experience')?.scrollIntoView({ behavior: 'smooth' }); }} className="btn-cute-pink" style={{ textDecoration: 'none', padding: '9px 24px', fontSize: '0.88rem' }}>
               <span>{t('Kinh nghiệm thực chiến')}</span>
             </a>
-            <a href="#achievements" className="btn-glass-pill" style={{ textDecoration: 'none', padding: '9px 24px', fontSize: '0.88rem' }}>
+            <a href="#achievements" onClick={(e) => { e.preventDefault(); document.getElementById('achievements')?.scrollIntoView({ behavior: 'smooth' }); }} className="btn-glass-pill" style={{ textDecoration: 'none', padding: '9px 24px', fontSize: '0.88rem' }}>
               <span>{t('Thành tựu nổi bật')}</span>
             </a>
           </div>
